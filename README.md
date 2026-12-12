@@ -13,7 +13,7 @@ The project was developed as part of the Bachelor's degree programme in Mechanic
 
 ## Repository Link
 
-https://github.com/YOUR-USERNAME/Modular-Test-Fixture
+https://github.com/Banduka/Modular-Test-Fixture-for-a-Test-Machine.git
 
 ## Author
 
